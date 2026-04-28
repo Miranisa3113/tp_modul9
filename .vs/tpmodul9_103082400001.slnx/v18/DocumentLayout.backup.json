@@ -1,12 +1,85 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67E275BF-2A15-DD85-72D4-3AD694EE1EC8}|tpmodul9_103082400001\\tpmodul9_103082400001.csproj|d:\\konstruksi perangkat lunak\\tpmodul9_103082400001\\tpmodul9_103082400001\\tpmodul9_103082400001.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{67E275BF-2A15-DD85-72D4-3AD694EE1EC8}|tpmodul9_103082400001\\tpmodul9_103082400001.csproj|solutionrelative:tpmodul9_103082400001\\tpmodul9_103082400001.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67E275BF-2A15-DD85-72D4-3AD694EE1EC8}|tpmodul9_103082400001\\tpmodul9_103082400001.csproj|d:\\konstruksi perangkat lunak\\tpmodul9_103082400001\\tpmodul9_103082400001\\mahasiswa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E275BF-2A15-DD85-72D4-3AD694EE1EC8}|tpmodul9_103082400001\\tpmodul9_103082400001.csproj|solutionrelative:tpmodul9_103082400001\\mahasiswa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67E275BF-2A15-DD85-72D4-3AD694EE1EC8}|tpmodul9_103082400001\\tpmodul9_103082400001.csproj|d:\\konstruksi perangkat lunak\\tpmodul9_103082400001\\tpmodul9_103082400001\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E275BF-2A15-DD85-72D4-3AD694EE1EC8}|tpmodul9_103082400001\\tpmodul9_103082400001.csproj|solutionrelative:tpmodul9_103082400001\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67E275BF-2A15-DD85-72D4-3AD694EE1EC8}|tpmodul9_103082400001\\tpmodul9_103082400001.csproj|d:\\konstruksi perangkat lunak\\tpmodul9_103082400001\\tpmodul9_103082400001\\controllers\\mahasiswacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67E275BF-2A15-DD85-72D4-3AD694EE1EC8}|tpmodul9_103082400001\\tpmodul9_103082400001.csproj|solutionrelative:tpmodul9_103082400001\\controllers\\mahasiswacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MahasiswaController.cs",
+              "DocumentMoniker": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\tpmodul9_103082400001\\Controllers\\MahasiswaController.cs",
+              "RelativeDocumentMoniker": "tpmodul9_103082400001\\Controllers\\MahasiswaController.cs",
+              "ToolTip": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\tpmodul9_103082400001\\Controllers\\MahasiswaController.cs",
+              "RelativeToolTip": "tpmodul9_103082400001\\Controllers\\MahasiswaController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T06:02:49.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\tpmodul9_103082400001\\Program.cs",
+              "RelativeDocumentMoniker": "tpmodul9_103082400001\\Program.cs",
+              "ToolTip": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\tpmodul9_103082400001\\Program.cs",
+              "RelativeToolTip": "tpmodul9_103082400001\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:54:35.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "tpmodul9_103082400001.http",
+              "DocumentMoniker": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\tpmodul9_103082400001\\tpmodul9_103082400001.http",
+              "RelativeDocumentMoniker": "tpmodul9_103082400001\\tpmodul9_103082400001.http",
+              "ToolTip": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\tpmodul9_103082400001\\tpmodul9_103082400001.http",
+              "RelativeToolTip": "tpmodul9_103082400001\\tpmodul9_103082400001.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-28T05:54:41.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Mahasiswa.cs",
+              "DocumentMoniker": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\tpmodul9_103082400001\\Mahasiswa.cs",
+              "RelativeDocumentMoniker": "tpmodul9_103082400001\\Mahasiswa.cs",
+              "ToolTip": "D:\\KONSTRUKSI PERANGKAT LUNAK\\tpmodul9_103082400001\\tpmodul9_103082400001\\Mahasiswa.cs",
+              "RelativeToolTip": "tpmodul9_103082400001\\Mahasiswa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:44:45.102Z"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
